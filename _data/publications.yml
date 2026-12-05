@@ -1,30 +1,135 @@
+- name: "MKA: Evaluating Multimodal Knowledge Agents on End-to-End Professional Tasks"
+  url: "https://arxiv.org/abs/2611.25228"
+  authors: ['anima', 'suhas', 'weicheng', 'ivor', 'ivan', 'antoine_yang', 'sergi', 'et_al']
+  authors_custom: 'A. Singh, S. Yogin, W. Kuo, I. Rendulic, I. Jurin, <a href="https://antoyang.github.io/" target="_blank" rel="noopener">A. Yang</a>, …, <strong class="author-self">S. Caelles</strong>, et al.'
+  publication: "arXiv:2611.25228, 2026"
+  venue_short: "arXiv 2026"
+  url_paper: "https://arxiv.org/pdf/2611.25228"
+  image: mka.png
+  bibtex_key: 'Singh_arXiv_2026'
+  bibtex: |
+    @article{Singh_arXiv_2026,
+      author  = {A. Singh and S. Yogin and W. Kuo and I. Rendulic and I. Jurin and A. Yang and O. Kelly and R. Doshi and H. Ayyubi and I. Bica and S. Caelles and others},
+      title   = {MKA: Evaluating Multimodal Knowledge Agents on end-to-end professional tasks},
+      journal = {arXiv:2611.25228},
+      year    = {2026}
+    }
+
+- name: "Introducing Agentic Video Understanding with Gemini"
+  url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-agentic-video-in-gemini/"
+  url_blog: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-agentic-video-in-gemini/"
+  authors_custom: '<strong class="author-self">S. Caelles</strong>, F. Pavetić, A. Iscen, S. Yogin, R. Doshi, <a href="https://scholar.google.com/citations?user=2-q0p_AAAAAJ&hl=en" target="_blank" rel="noopener">M. Lučić</a>, and the Agentic Vision Team'
+  publication: "Google Blog, Sep 2026"
+  venue_short: "Google Blog 2026"
+  image: agentic-video.png
+  image_fit: cover
+  bibtex_key: 'AgenticVideo_2026'
+  bibtex: |
+    @misc{AgenticVideo_2026,
+      author       = {R. Doshi and M. Lu{\v{c}}i{\'c} and S. Caelles and F. Paveti{\'c} and A. Iscen and S. Yogin and {Agentic Vision Team}},
+      title        = {Introducing Agentic Video Understanding with Gemini},
+      howpublished = {Google Blog},
+      month        = sep,
+      year         = {2026},
+      url          = {https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-agentic-video-in-gemini/}
+    }
+
+- name: "Gemini 2.5: Pushing the Frontier with Advanced Reasoning, Multimodality, Long Context, and Next Generation Agentic Capabilities"
+  url: "https://arxiv.org/abs/2507.06261"
+  authors_custom: 'Gemini Team, Google (incl. <strong class="author-self">S. Caelles</strong>)'
+  publication: "Technical Report, arXiv:2507.06261, 2025"
+  venue_short: "arXiv 2025"
+  url_paper: "https://arxiv.org/pdf/2507.06261"
+  url_blog: "https://developers.googleblog.com/en/gemini-2-5-video-understanding/"
+  image: gemini-2-5.png
+  image_fit: cover
+  bibtex_key: 'Gemini25_2025'
+  bibtex: |
+    @article{Gemini25_2025,
+      author  = {Gemini Team, Google},
+      title   = {Gemini 2.5: Pushing the Frontier with Advanced Reasoning, Multimodality, Long Context, and Next Generation Agentic Capabilities},
+      journal = {arXiv:2507.06261},
+      year    = {2025}
+    }
+
+- name: "Gemini 1.5: Unlocking Multimodal Understanding Across Millions of Tokens of Context"
+  url: "https://arxiv.org/abs/2403.05530"
+  authors_custom: 'Gemini Team, Google (incl. <strong class="author-self">S. Caelles</strong>)'
+  publication: "Technical Report, arXiv:2403.05530, 2024"
+  venue_short: "arXiv 2024"
+  url_paper: "https://arxiv.org/pdf/2403.05530"
+  image: gemini-1-5.png
+  bibtex_key: 'Gemini15_2024'
+  bibtex: |
+    @article{Gemini15_2024,
+      author  = {Gemini Team, Google},
+      title   = {Gemini 1.5: Unlocking multimodal understanding across millions of tokens of context},
+      journal = {arXiv:2403.05530},
+      year    = {2024}
+    }
+
+- name: "Gemini: A Family of Highly Capable Multimodal Models"
+  url: "https://arxiv.org/abs/2312.11805"
+  authors_custom: 'Gemini Team, Google (incl. <strong class="author-self">S. Caelles</strong>)'
+  publication: "Technical Report, arXiv:2312.11805, 2023"
+  venue_short: "arXiv 2023"
+  url_paper: "https://arxiv.org/pdf/2312.11805"
+  image: gemini-1-0.png
+  bibtex_key: 'Gemini_2023'
+  bibtex: |
+    @article{Gemini_2023,
+      author  = {Gemini Team, Google},
+      title   = {Gemini: A Family of Highly Capable Multimodal Models},
+      journal = {arXiv:2312.11805},
+      year    = {2023}
+    }
+
+- name: "VCT: A Video Compression Transformer"
+  url: "https://arxiv.org/abs/2206.07307"
+  authors: ['fabian', 'george', 'david_minnen', 'sung_jin', 'sergi', 'mario', 'eirikur']
+  publication: "Advances in Neural Information Processing Systems (NeurIPS), 2022"
+  venue_short: "NeurIPS 2022"
+  url_paper: "https://arxiv.org/pdf/2206.07307.pdf"
+  url_code: "https://github.com/google-research/google-research/tree/master/vct"
+  image: vct.png
+  bibtex_key: 'Mentzer_NeurIPS_2022'
+  bibtex: |
+    @inproceedings{Mentzer_NeurIPS_2022,
+      author    = {F. Mentzer and G. Toderici and D. Minnen and S.-J. Hwang and S. Caelles and M. Lu{\v{c}}i{\'c} and E. Agustsson},
+      title     = {VCT: A Video Compression Transformer},
+      booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+      year      = {2022}
+    }
+
 - name: "The 2019 DAVIS Challenge on VOS: Unsupervised Multi-Object Segmentation"
   url: "https://davischallenge.org/challenge2019/index.html"
   authors: ['sergi', 'jordi', 'federico', 'alberto', 'kevis', 'luc']
   publication: "arXiv:1905.00737, 2019"
+  venue_short: "arXiv 2019"
   url_paper: "https://arxiv.org/pdf/1905.00737.pdf"
   image: davis-2019.jpg
   bibtex_key: 'Caelles_arXiv_2019'
   bibtex: |
-    @article{Caelles_arXiv_2019, 
-      author = {S. Caelles and J. Pont-Tuset and and F. Perazzi and A. Montes and K.-K. Maninis and L. {Van Gool}},
-      title = {The 2019 DAVIS Challenge on VOS: Unsupervised Multi-Object Segmentation},
+    @article{Caelles_arXiv_2019,
+      author  = {S. Caelles and J. Pont-Tuset and F. Perazzi and A. Montes and K.-K. Maninis and L. {Van Gool}},
+      title   = {The 2019 DAVIS Challenge on VOS: Unsupervised Multi-Object Segmentation},
       journal = {arXiv:1905.00737},
-      year = {2019}
+      year    = {2019}
     }
-    
-- name: "Fast video object segmentation with Spatio-Temporal GANs"
+
+- name: "Fast Video Object Segmentation with Spatio-Temporal GANs"
   url: "https://arxiv.org/abs/1903.12161"
   authors: ['sergi_joint', 'albert_joint', 'francesc', 'alberto_sanfeliu', 'luc']
   publication: "arXiv:1903.12161, 2019"
+  venue_short: "arXiv 2019"
   url_paper: "https://arxiv.org/pdf/1903.12161"
   image: fastgan.jpg
   bibtex_key: 'Cae+19'
   bibtex: |
-    @inproceedings{Cae+19,
+    @article{Cae+19,
       author  = {S. Caelles and A. Pumarola and F. Moreno-Noguer and A. Sanfeliu and L. {Van Gool}},
-      title   = {Fast video object segmentation with Spatio-Temporal GANs},
-      booktitle = {arXiv:1903.12161},
+      title   = {Fast Video Object Segmentation with Spatio-Temporal GANs},
+      journal = {arXiv:1903.12161},
       year    = {2019}
     }
 
@@ -32,101 +137,98 @@
   url: "http://www.vision.ee.ethz.ch/~cvlsegmentation/dextr/"
   authors: ['kevis_joint', 'sergi_joint', 'jordi', 'luc']
   publication: "Computer Vision and Pattern Recognition (CVPR), 2018"
+  venue_short: "CVPR 2018"
   url_code: "https://github.com/scaelles/DEXTR-PyTorch"
-  url_paper: "http://openaccess.thecvf.com/content_cvpr_2018/papers/Maninis_Deep_Extreme_Cut_CVPR_2018_paper.pdf"
+  url_paper: "https://openaccess.thecvf.com/content_cvpr_2018/papers/Maninis_Deep_Extreme_Cut_CVPR_2018_paper.pdf"
   image: dextr.png
+  image_fit: cover
   bibtex_key: 'Man+18'
   bibtex: |
     @inproceedings{Man+18,
-      author  = {K.-K. Maninis and S. Caelles and J. Pont-Tuset and L. {Van Gool}},
-      title   = {Deep Extreme Cut: From Extreme Points to Object Segmentation},
+      author    = {K.-K. Maninis and S. Caelles and J. Pont-Tuset and L. {Van Gool}},
+      title     = {Deep Extreme Cut: From Extreme Points to Object Segmentation},
       booktitle = {Computer Vision and Pattern Recognition (CVPR)},
-      year    = {2018}
+      year      = {2018}
     }
 
 - name: "The 2018 DAVIS Challenge on Video Object Segmentation"
   url: "https://davischallenge.org/challenge2018/index.html"
   authors: ['sergi', 'alberto', 'kevis', 'yuhua', 'luc', 'federico', 'jordi']
   publication: "arXiv:1803.00557, 2018"
+  venue_short: "arXiv 2018"
   url_paper: "https://arxiv.org/pdf/1803.00557"
   image: davis-2018.png
   bibtex_key: 'Caelles_arXiv_2018'
   bibtex: |
-    @article{Caelles_arXiv_2018, 
-      author = {S. Caelles and A. Montes and K.-K. Maninis and Y. Chen and L. {Van Gool} and F. Perazzi and J. Pont-Tuset},
-      title = {The 2018 DAVIS Challenge on Video Object Segmentation},
+    @article{Caelles_arXiv_2018,
+      author  = {S. Caelles and A. Montes and K.-K. Maninis and Y. Chen and L. {Van Gool} and F. Perazzi and J. Pont-Tuset},
+      title   = {The 2018 DAVIS Challenge on Video Object Segmentation},
       journal = {arXiv:1803.00557},
-      year = {2018}
+      year    = {2018}
     }
 
 - name: "Video Object Segmentation Without Temporal Information"
   url: "http://people.ee.ethz.ch/~cvlsegmentation/osvos-s/"
   authors: ['kevis_joint', 'sergi_joint', 'yuhua', 'jordi', 'laura', 'daniel', 'luc']
   publication: "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2018"
+  venue_short: "TPAMI 2018"
   url_paper: "https://ieeexplore.ieee.org/document/8362936/"
   image: osvoss.png
   bibtex_key: 'Man+18b'
   bibtex: |
-   @Article{Man+18b,
-      Author  = {K.-K. Maninis and S. Caelles and Y. Chen and J. Pont-Tuset and L. Leal-Taix\'e and D. Cremers and L. {Van Gool}},
-      Title   = {Video Object Segmentation Without Temporal Information},
-      Journal   = {IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)},
-      Year    = {2018}
+    @article{Man+18b,
+      author  = {K.-K. Maninis and S. Caelles and Y. Chen and J. Pont-Tuset and L. Leal-Taix\'e and D. Cremers and L. {Van Gool}},
+      title   = {Video Object Segmentation Without Temporal Information},
+      journal = {IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)},
+      year    = {2018}
     }
 
 - name: "Iterative Deep Learning for Road Topology Extraction"
   url: "https://carlesventura.github.io/iterative-dl-road-website/"
   authors: ['carles', 'jordi', 'sergi', 'kevis', 'luc']
   publication: "British Machine Vision Conference (BMVC), 2018"
+  venue_short: "BMVC 2018"
   url_code: "https://github.com/carlesventura/iterative-deep-learning"
   url_paper: "http://bmvc2018.org/contents/papers/0905.pdf"
   image: roads-qualitative-results.png
   bibtex_key: 'Venture_bmvc_2018'
   bibtex: |
-    @article{Venture_bmvc_2018, 
-      author = {C. Ventura and J. Pont-Tuset and S. Caelles and K.-K. Maninis and L. {Van Gool}},
-      title = {Iterative Deep Learning for Road Topology Extraction},
-      journal = {British Machine Vision Conference (BMVC)},
-      year = {2018}
+    @inproceedings{Venture_bmvc_2018,
+      author    = {C. Ventura and J. Pont-Tuset and S. Caelles and K.-K. Maninis and L. {Van Gool}},
+      title     = {Iterative Deep Learning for Road Topology Extraction},
+      booktitle = {British Machine Vision Conference (BMVC)},
+      year      = {2018}
     }
 
 - name: "The 2017 DAVIS Challenge on Video Object Segmentation"
   url: "https://davischallenge.org/challenge2017/index.html"
   authors: ['jordi', 'federico', 'sergi', 'pablo', 'alexander', 'luc']
   publication: "arXiv:1704.00675, 2017"
-  url_paper: https://arxiv.org/abs/1704.00675"
+  venue_short: "arXiv 2017"
+  url_paper: "https://arxiv.org/pdf/1704.00675.pdf"
   image: davis-2017.jpg
   bibtex_key: 'Pont-Tuset_arXiv_2017'
   bibtex: |
     @article{Pont-Tuset_arXiv_2017,
-      author = {J. Pont-Tuset and F. Perazzi and S. Caelles and P. Arbel\'aez and A. Sorkine-Hornung and L. {Van Gool}},
-      title = {The 2017 DAVIS Challenge on Video Object Segmentation},
+      author  = {J. Pont-Tuset and F. Perazzi and S. Caelles and P. Arbel\'aez and A. Sorkine-Hornung and L. {Van Gool}},
+      title   = {The 2017 DAVIS Challenge on Video Object Segmentation},
       journal = {arXiv:1704.00675},
-      year = {2017}
+      year    = {2017}
     }
 
 - name: "One-Shot Video Object Segmentation"
   url: "http://www.vision.ee.ethz.ch/~cvlsegmentation/osvos/"
   authors: ['sergi_joint', 'kevis_joint', 'jordi', 'laura', 'daniel', 'luc']
   publication: "Computer Vision and Pattern Recognition (CVPR), 2017"
+  venue_short: "CVPR 2017"
   url_code: "https://github.com/scaelles/OSVOS-TensorFlow"
-  url_paper: http://openaccess.thecvf.com/content_cvpr_2017/papers/Caelles_One-Shot_Video_Object_CVPR_2017_paper.pdf
+  url_paper: "https://openaccess.thecvf.com/content_cvpr_2017/papers/Caelles_One-Shot_Video_Object_CVPR_2017_paper.pdf"
   image: osvos.png
   bibtex_key: 'Cae+17'
   bibtex: |
     @inproceedings{Cae+17,
-      Author  = {S. Caelles and K.-K. Maninis and J. Pont-Tuset and L. Leal-Taix\'e and D. Cremers and L. {Van Gool}},
-      Title   = {One-Shot Video Object Segmentation},
-      Booktitle = {Computer Vision and Pattern Recognition (CVPR)},
-      Year    = {2017}
+      author    = {S. Caelles and K.-K. Maninis and J. Pont-Tuset and L. Leal-Taix\'e and D. Cremers and L. {Van Gool}},
+      title     = {One-Shot Video Object Segmentation},
+      booktitle = {Computer Vision and Pattern Recognition (CVPR)},
+      year      = {2017}
     }
-
-
-
-# - name: ""
-  # url: ""
-  # authors: ""
-  # publication: ""
-  # url_code: ""
-  # url_pdf: ""
-  # image: 

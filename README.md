@@ -1,10 +1,23 @@
-## Website build with Flexible-Jekyll
+# sergicaelles.com
 
-More info about the theme [here](https://github.com/artemsheludko/flexible-jekyll).
+Personal academic website for Sergi Caelles, built with Jekyll and hosted on GitHub Pages.
 
-### Installation
-Follow instructions [here](https://jekyllrb.com/docs/installation/windows/) to install Ruby < 2.6 for package compatibility.
+## Updating Content
 
-### License
+All site content is driven by YAML files in `_data/` and metadata in `_config.yml`:
 
-GNU General Public License v3.0
+- `_config.yml` — Name, role, social handles, and obfuscated email.
+- `_data/about.yml` — Biography paragraphs and career highlights.
+- `_data/latest_news.yml` — Chronological news entries.
+- `_data/publications.yml` — Papers, links, optional thumbnails or editorial badges, and BibTeX entries.
+- `_data/authors.yml` — Co-author names and profile URLs.
+- `_data/projects.yml` — Side and hackathon projects.
+
+Styles live directly in `assets/css/main.css` (Vanilla CSS with light/dark theme tokens) and client-side interactions in `assets/js/main.js`.
+
+## Running Locally
+
+```bash
+bundle install
+bundle exec jekyll serve
+```

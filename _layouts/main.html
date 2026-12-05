@@ -2,68 +2,147 @@
 layout: default
 ---
 
-<aside class="sidebar">
-  <header>
-    <div class="about">
-      <div class="cover-author-image">
-        <a href="{{site.baseurl}}/"><img src="{{site.baseurl}}/assets/img/{% if site.author-img %}{{site.author-img}}{% endif %}" alt="{{site.author}}"></a>
+<div class="site-shell">
+  <aside class="sidebar" aria-label="Profile and navigation">
+    <div class="sidebar-top">
+      <div class="profile-header">
+        <a href="{{ site.baseurl }}/" class="avatar-link" aria-label="{{ site.author }} home">
+          <img
+            class="avatar-img"
+            src="{{ site.baseurl }}/assets/img/{{ site.author-img }}"
+            alt="Portrait of {{ site.author }}"
+            width="116"
+            height="116"
+          >
+        </a>
+        <div class="profile-identity">
+          <h1 class="author-name"><a href="{{ site.baseurl }}/">{{ site.author }}</a></h1>
+          <p class="author-role">{{ site.about-author }}</p>
+          {% if site.author-team %}
+          <p class="author-team">{{ site.author-team }}</p>
+          {% endif %}
+        </div>
       </div>
-      <div class="author-name">{{site.author}}</div>
-      <p>{{site.about-author}}</p>
+
+      <nav class="site-nav" aria-label="Page sections">
+        <a id="nav-about" class="nav-link is-active" href="{{ site.baseurl }}/#about">About</a>
+        <a id="nav-news" class="nav-link" href="{{ site.baseurl }}/#news">Latest News</a>
+        <a id="nav-publications" class="nav-link" href="{{ site.baseurl }}/#publications">Publications</a>
+        <a id="nav-projects" class="nav-link" href="{{ site.baseurl }}/#projects">Fun Projects</a>
+        <a id="nav-cv" class="nav-link nav-link-external" href="{{ site.baseurl }}/assets/curriculum-vitae.pdf" target="_blank" rel="noopener">
+          <span>Curriculum Vitae</span>
+          <svg class="icon-xs" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5.5 10.5L11 5M11 5H6.5M11 5v4.5"/>
+          </svg>
+        </a>
+      </nav>
     </div>
-  </header> <!-- End Header -->
-  <footer>
-    <section class="contact">
-      <h3 class="contact-title">Contact me</h3>
-      <ul>
-        {% if site.social-twitter %}
-          <li><a href="https://twitter.com/{{ site.social-twitter }}" target="_blank"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
-        {% else %}
-          <li><a href="https://twitter.com/artemsheludko_" target="_blank"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
-        {% endif %}
+
+    <div class="sidebar-footer">
+      <ul class="social-list" aria-label="Social links">
         {% if site.google-scholar %}
-          <li><a href="https://scholar.google.es/citations?user={{ site.google-scholar }}" target="_blank"><i class="ai ai-google-scholar" aria-hidden="true"></i></a></li>
-        {% else %}
-          <li><a href="https://scholar.google.es/" target="_blank"><i class="ai ai-google-scholar" aria-hidden="true"></i></a></li>
+        <li>
+          <a id="social-scholar" class="social-link" href="https://scholar.google.com/citations?user={{ site.google-scholar }}" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 10L12 5 2 10l10 5 10-5z"/>
+              <path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5"/>
+            </svg>
+          </a>
+        </li>
         {% endif %}
         {% if site.social-github %}
-          <li class="github"><a href="https://github.com/{{site.social-github}}" target="_blank"><i class="fa fa-github"></i></a></li>
-        {% else %}
-          <li class="github"><a href="https://github.com/" target="_blank"><i class="fa fa-github" aria-hidden="true"></i></a></li>
+        <li>
+          <a id="social-github" class="social-link" href="https://github.com/{{ site.social-github }}" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/>
+              <path d="M9 18c-4.51 2-5-2-7-2"/>
+            </svg>
+          </a>
+        </li>
         {% endif %}
         {% if site.social-linkedin %}
-          <li class="linkedin"><a href="https://in.linkedin.com/in/{{site.social-linkedin}}" target="_blank"><i class="fa fa-linkedin"></i></a></li>
-        {% else %}
-          <li class="linkedin"><a href="https://in.linkedin.com/" target="_blank"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
+        <li>
+          <a id="social-linkedin" class="social-link" href="https://www.linkedin.com/in/{{ site.social-linkedin }}/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+              <rect x="2" y="9" width="4" height="12"/>
+              <circle cx="4" cy="4" r="2"/>
+            </svg>
+          </a>
+        </li>
+        {% endif %}
+        {% if site.social-twitter %}
+        <li>
+          <a id="social-twitter" class="social-link" href="https://x.com/{{ site.social-twitter }}" target="_blank" rel="noopener" aria-label="X (Twitter)" title="X (Twitter)">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+            </svg>
+          </a>
+        </li>
         {% endif %}
         {% if site.social-email %}
-          <li class="email"><a href=" " onclick='openMailer(this,"znvygb:fpnryyrf@tbbtyr.pbz");'><i class="fa fa-envelope-o"></i></a></li>
-        {% else %}
-          <li class="email"><a href="mailto:example.david@blog.com"><i class="fa fa-envelope-o" aria-hidden="true"></i></a></li>
+        <li>
+          <a id="email-link" class="social-link" href="#contact-email" data-email="{{ site.social-email }}" aria-label="Email" title="Email">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2"/>
+              <path d="M22 7l-10 6L2 7"/>
+            </svg>
+          </a>
+        </li>
         {% endif %}
       </ul>
-    </section> <!-- End Section Contact -->
-    <div class="copyright">
-      <p>{{site.time | date: '%Y'}} &copy; {{site.author}}</p>
-      <p style="font-size: 12px; margin-top: -14px">Powered by flexible-jekyll</p>
-    </div>
-  </footer> <!-- End Footer -->
-</aside> <!-- End Sidebar -->
-<div class="content-box clearfix">
-  {{ content }}
-</div>
 
-<script type="text/javascript">
-function decode(a) {
-  return a.replace(/[a-zA-Z]/g, function(c){
-    return String.fromCharCode((c <= "Z" ? 90 : 122) >= (c = c.charCodeAt(0) + 13)
-                               ? c : c - 26);
-  })
-}
-function openMailer(element, email_encrypted) {
-var y = decode(email_encrypted);
-element.setAttribute("href", y);
-element.setAttribute("onclick", "");
-element.firstChild.nodeValue = "Open email software";
-}
-</script>
+      <div class="sidebar-meta">
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle light/dark mode">
+          <svg class="icon-xs icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg class="icon-xs icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <span class="theme-toggle-label">Theme</span>
+        </button>
+        <p class="copyright">&copy; {{ site.time | date: '%Y' }} {{ site.author }}</p>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Compact sticky identity + navigation bar shown only on narrow mobile (< 640px) -->
+  <div class="mobile-nav-bar" role="navigation" aria-label="Quick section navigation">
+    <div class="mobile-nav-top">
+      <a class="mobile-brand" href="{{ site.baseurl }}/#about">
+        <img
+          class="mobile-brand-avatar"
+          src="{{ site.baseurl }}/assets/img/{{ site.author-img }}"
+          alt="{{ site.author }}"
+          width="28"
+          height="28"
+        >
+        <span class="mobile-brand-name">{{ site.author }}</span>
+      </a>
+      <button id="theme-toggle-mobile" class="theme-toggle-icon" type="button" aria-label="Toggle color theme" title="Toggle light/dark mode">
+        <svg class="icon-xs icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+        </svg>
+        <svg class="icon-xs icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+      </button>
+    </div>
+    <div class="mobile-nav-links">
+      <a class="mobile-nav-link is-active" href="{{ site.baseurl }}/#about">About</a>
+      <a class="mobile-nav-link" href="{{ site.baseurl }}/#news">News</a>
+      <a class="mobile-nav-link" href="{{ site.baseurl }}/#publications">Publications</a>
+      <a class="mobile-nav-link" href="{{ site.baseurl }}/#projects">Projects</a>
+    </div>
+  </div>
+
+  <main id="main-content" class="main-content">
+    {{ content }}
+    <footer class="mobile-footer">
+      <p>&copy; {{ site.time | date: '%Y' }} {{ site.author }}</p>
+    </footer>
+  </main>
+</div>

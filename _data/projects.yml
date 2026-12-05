@@ -1,29 +1,33 @@
-- title: 'Pineapple'
-  description: 'App that allows placing virtual food on your yet empty plate in a restaurant — so that you can always see what you get before you order it!'
-  teammates: 'With N. Kobyshev.'
-  location: 'HackZurich 2017'
-  url: 'https://devpost.com/software/pineapple-v7e1jm'
-  video_url: 'https://www.youtube.com/watch?v=ugE5GQb0FXQ'
+- title: "Pineapple"
+  description: "App that lets you place virtual food onto your empty plate in a restaurant — so you can always see what you get before ordering."
+  teammates: "With N. Kobyshev."
+  location: "HackZurich 2017"
+  url: "https://devpost.com/software/pineapple-v7e1jm"
+  video_url: "https://www.youtube.com/watch?v=ugE5GQb0FXQ"
   img: pineapple.png
-  media: 
-    - "https://www.20min.ch/digital/news/story/iPhones-sehen-jetzt--was-eigentlich-gar-nicht-da-ist-10789848"
-    - "https://www.startupticker.ch/en/news/september-2017/vom-hack-zur-app"
+  media:
+    - label: "20 Minuten"
+      url: "https://www.20min.ch/digital/news/story/iPhones-sehen-jetzt--was-eigentlich-gar-nicht-da-ist-10789848"
+    - label: "Startupticker"
+      url: "https://www.startupticker.ch/en/news/september-2017/vom-hack-zur-app"
 
-- title: 'Well2Go'
-  description: 'Project carried out in collaboration with ESADE and IED students to improve public health by providing safe access to water. We developed a sensor network able to detect the state of the wells in developing countries, bringing real time information to a platform to ensure their maintenance. The project was the winner of the CBI Mediterranean 2015.'
-  teammates: 'With A. Gran, F. Haddad, T. Mendes, B. Rosàs, N. Tsvetkov.'
-  location: 'Challenge Based Innovation, IdeaSquare CERN 2016'
-  url: 'http://projects.cbi-course.com/otw_pm_portfolio/team-planck-well2go-2015/'
-  video_url: 'https://www.youtube.com/watch?time_continue=156&v=YzfT-JAuRr4'
+- title: "Well2Go"
+  description: "Built in collaboration with ESADE and IED students to improve public health through safe water access. We developed a sensor network to monitor well status in developing countries in real time. Winner of CBI Mediterranean 2015."
+  teammates: "With A. Gran, F. Haddad, T. Mendes, B. Rosàs, N. Tsvetkov."
+  location: "Challenge Based Innovation, IdeaSquare CERN 2016"
+  url: "http://projects.cbi-course.com/otw_pm_portfolio/team-planck-well2go-2015/"
+  video_url: "https://www.youtube.com/watch?time_continue=156&v=YzfT-JAuRr4"
   img: well2go.png
-  media: 
-    - http://www.elmundo.es/economia/2016/01/05/568ba610ca47412e328b461d.html
-    - https://enginyeriafisica.etsetb.upc.edu/ca/tambe/noticies/LV24des15.pdf
+  media:
+    - label: "El Mundo"
+      url: "http://www.elmundo.es/economia/2016/01/05/568ba610ca47412e328b461d.html"
+    - label: "La Vanguardia"
+      url: "https://enginyeriafisica.etsetb.upc.edu/ca/tambe/noticies/LV24des15.pdf"
 
-- title: 'CityFlow'
-  description: 'Platform that provides real-time information about hot areas in Barcelona, based on the information given by the geolocalization of Instagram posts uploaded in the city. It was selected for the Global Urban DataFest Contest.'
-  teammates: 'With R. Boada, M. Dalmases, A. Fernàndez, A. Gómez, M. Martí.'
-  location: 'Barcelona Smart Cities Hackathon 2015'
+- title: "CityFlow"
+  description: "Platform providing real-time heatmaps of active areas in Barcelona based on geolocated Instagram posts. Selected for the Global Urban DataFest Contest."
+  teammates: "With R. Boada, M. Dalmases, A. Fernàndez, A. Gómez, M. Martí."
+  location: "Barcelona Smart Cities Hackathon 2015"
   url: "http://www.global.datafest.net/a/datafest.net/globalurbandatafest/projects/cityflow"
   video_url: "https://www.youtube.com/watch?v=L76xawJMdOE"
   img: cityflow.png

@@ -1,98 +1,227 @@
 ---
 layout: main
 ---
-<script type="text/javascript">
- <!--
- // Toggle Display of BibTeX
- function toggleBibtex(articleid) {
-     var bib = document.getElementById('bib_'+articleid);
-     if (bib) {
-         if(bib.className.indexOf('bibtex') != -1) {
-             bib.className.indexOf('noshow') == -1?bib.className = 'bibtex noshow':bib.className = 'bibtex';
-         }
-     } else {
-         return;
-     }
- }
--->
-</script>
 
-<h1 class="post-title">About</h1>
-<article class="post">
-  <div class="post-about">
-    <p>{{ site.data.about.text}}</p>
+<section id="about" class="content-section" aria-labelledby="heading-about">
+  <div class="section-header">
+    <h2 id="heading-about" class="section-title">About</h2>
   </div>
-</article>
 
-<h1 class="post-title">Latest News</h1>
-<article class="post">
-	<div class="post-content">
-	{% for new in site.data.latest_news %}
-    <p class="post-news">
-    <a class="post-date">[{{ new.date }}]: </a>
-    <a class="post-new">{{ new.text }}</a>
-    </p>
-	{% endfor %}
-</div>
-</article>
-
-<div class="pure-g">
-<div class="pure-u-1-1" style="text-align:center">
-<h1 style="text-align:center">Publications</h1>
-</div>
-</div>
-{% for publication in site.data.publications %}
-<article class="post">
-  {% if publication.image %}
-    <a class="post-thumbnail" style="background-image: url({{"/assets/img/" | prepend: site.baseurl | append : publication.image}});" href="{{publication.url}}" target="_blank"></a>
-  {% else %}
-  {% endif %}
-  <div class="post-content">
-    <p class="post-title"><a href="{{publication.url}}" target="_blank">{{publication.name}}</a></p>
-    {% for author in publication.authors %}
-      {% if site.data.authors[author].url %}
-      <a class="post-authors" href="{{site.data.authors[author].url}}" target="_blank">{{site.data.authors[author].name}}</a>
-      {% else %}
-      <a class="post-authors">{{site.data.authors[author].name}}</a>
-      {% endif %}
-      {% if forloop.last == false %}
-      ,
-      {% endif %}
+  <div class="about-prose">
+    {% for paragraph in site.data.about.paragraphs %}
+      <p>{{ paragraph }}</p>
     {% endfor %}
-    <p class="post-publication">{{publication.publication}}</p>
-    <p class="post-words">
-      <a href="{{publication.url_paper}}" target="_blank">[PDF]</a>
-      <a href="{{publication.url}}" target="_blank">[Website]</a>
-      {% if publication.url_code %}
-        <a href="{{publication.url_code}}" target="_blank">[Code]</a>
-      {% else %}
-      {% endif %}
-      <a href="javascript:toggleBibtex('{{publication.bibtex_key}}')" class="bibtex_button">[BibTex]</a>
-      <div id="bib_{{publication.bibtex_key}}" class="bibtex noshow"><pre>{{publication.bibtex}}</pre></div>
-    </p> 
-
   </div>
-</article>
-{% endfor %}
 
-<h1 class="post-title" align="center"">Fun projects</h2>
-{% for project in site.data.projects %}  
-<article class="post">
-  <a class="post-thumbnail-project" style="background-image: url({{"/assets/img/" | prepend: site.baseurl | append : project.img}});" href="{{project.video_url}}" target="_blank"></a>
-  <div class="post-content" style="text-align: justify;">
-    <p class="post-title"><a href="{{project.video_url}}" target="_blank">{{project.title}}</a></p>
-    <p class="post-authors">{{project.description}}</p>
-    <p class="post-teammates">{{project.teammates}}</p>
-    <p class="post-publication">{{project.location}}</p>
-    <p class="post-words">
-      <a href="{{project.video_url}}" target="_blank">[Video]</a>
-      <a href="{{project.url}}" target="_blank">[More info]</a>
-      {% for med in project.media %}  
-        <a href="{{med}}" target="_blank">[Media]</a>
-      {% endfor %}
-    </p> 
+  <div class="about-actions">
+    <a id="about-cv-btn" class="btn-primary" href="{{ site.baseurl }}/assets/curriculum-vitae.pdf" target="_blank" rel="noopener">
+      <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+        <polyline points="14 2 14 8 20 8"/>
+        <line x1="16" y1="13" x2="8" y2="13"/>
+        <line x1="16" y1="17" x2="8" y2="17"/>
+      </svg>
+      <span>Curriculum Vitae (PDF)</span>
+    </a>
+    <a id="about-scholar-btn" class="btn-secondary" href="https://scholar.google.com/citations?user={{ site.google-scholar }}" target="_blank" rel="noopener">
+      <span>Google Scholar</span>
+      <svg class="icon-xs" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M5.5 10.5L11 5M11 5H6.5M11 5v4.5"/>
+      </svg>
+    </a>
   </div>
-</article>
-{% endfor %}
 
+  {% if site.data.about.highlights %}
+  <div class="career-strip" aria-label="Experience and education">
+    {% for item in site.data.about.highlights %}
+    <div class="career-row">
+      <span class="career-period">{{ item.period }}</span>
+      <div class="career-detail">
+        <span class="career-role">{{ item.role }}</span>
+        <span class="career-org">{{ item.org }}</span>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+  {% endif %}
+</section>
 
+<section id="news" class="content-section" aria-labelledby="heading-news">
+  <div class="section-header">
+    <h2 id="heading-news" class="section-title">Latest News</h2>
+  </div>
+
+  <ol class="news-list" id="news-list">
+    {% for item in site.data.latest_news %}
+    <li class="news-item{% if forloop.index > 6 %} news-item-extra is-hidden{% endif %}">
+      <time class="news-date">{{ item.date }}</time>
+      <div class="news-text">{{ item.text }}</div>
+    </li>
+    {% endfor %}
+  </ol>
+
+  {% if site.data.latest_news.size > 6 %}
+  <div class="news-footer">
+    <button id="toggle-news-btn" class="text-toggle-btn" type="button" aria-expanded="false" aria-controls="news-list">
+      <span class="toggle-label">Show earlier news ({{ site.data.latest_news.size | minus: 6 }} more)</span>
+      <svg class="icon-xs chevron-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 6l4 4 4-4"/>
+      </svg>
+    </button>
+  </div>
+  {% endif %}
+</section>
+
+<section id="publications" class="content-section" aria-labelledby="heading-publications">
+  <div class="section-header section-header-row">
+    <div>
+      <h2 id="heading-publications" class="section-title">Publications</h2>
+      <p class="section-note">* denotes equal contribution</p>
+    </div>
+    <a class="section-link" href="https://scholar.google.com/citations?user={{ site.google-scholar }}" target="_blank" rel="noopener">
+      Full list on Scholar
+      <svg class="icon-xs" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M5.5 10.5L11 5M11 5H6.5M11 5v4.5"/>
+      </svg>
+    </a>
+  </div>
+
+  <div class="publications-list">
+    {% for publication in site.data.publications %}
+    <article class="pub-card">
+      <a class="pub-media{% if publication.image %} pub-media-img{% if publication.image_fit == 'cover' %} pub-media-cover{% endif %}{% else %} pub-media-plate{% endif %}" href="{{ publication.url }}" target="_blank" rel="noopener" aria-label="{{ publication.name }}">
+        {% if publication.image %}
+          <img
+            src="{{ '/assets/img/' | prepend: site.baseurl | append: publication.image }}"
+            alt="Figure from {{ publication.name }}"
+          >
+        {% else %}
+          <div class="pub-plate">
+            <span class="pub-plate-title">{{ publication.badge_title | default: publication.venue_short }}</span>
+            {% if publication.badge_sub %}
+            <span class="pub-plate-sub">{{ publication.badge_sub }}</span>
+            {% endif %}
+          </div>
+        {% endif %}
+      </a>
+
+      <div class="pub-body">
+        <h3 class="pub-title">
+          <a href="{{ publication.url }}" target="_blank" rel="noopener">{{ publication.name }}</a>
+        </h3>
+
+        <p class="pub-authors">
+          {%- if publication.authors_custom -%}
+            {{ publication.authors_custom }}
+          {%- else -%}
+            {%- for author_key in publication.authors -%}
+              {%- assign author = site.data.authors[author_key] -%}
+              {%- if author.self -%}
+                <strong class="author-self">{{ author.name }}</strong>
+              {%- elsif author.url -%}
+                <a href="{{ author.url }}" target="_blank" rel="noopener">{{ author.name }}</a>
+              {%- else -%}
+                <span>{{ author.name }}</span>
+              {%- endif -%}
+              {%- unless forloop.last -%}, {% endunless -%}
+            {%- endfor -%}
+          {%- endif -%}
+        </p>
+
+        <p class="pub-venue">
+          {% if publication.venue_short %}
+          <span class="venue-tag">{{ publication.venue_short }}</span>
+          {% endif %}
+          <span class="venue-full">{{ publication.publication }}</span>
+        </p>
+
+        <div class="action-pills">
+          {% if publication.url_paper %}
+          <a class="pill" href="{{ publication.url_paper }}" target="_blank" rel="noopener">PDF</a>
+          {% endif %}
+          {% if publication.url and publication.url != publication.url_blog %}
+          <a class="pill" href="{{ publication.url }}" target="_blank" rel="noopener">Website</a>
+          {% endif %}
+          {% if publication.url_blog %}
+          <a class="pill" href="{{ publication.url_blog }}" target="_blank" rel="noopener">Blog</a>
+          {% endif %}
+          {% if publication.url_code %}
+          <a class="pill" href="{{ publication.url_code }}" target="_blank" rel="noopener">Code</a>
+          {% endif %}
+          {% if publication.bibtex %}
+          <button
+            id="bib-btn-{{ publication.bibtex_key }}"
+            class="pill pill-button"
+            type="button"
+            data-bib-target="bib-{{ publication.bibtex_key }}"
+            aria-expanded="false"
+            aria-controls="bib-{{ publication.bibtex_key }}"
+          >
+            BibTeX
+          </button>
+          {% endif %}
+        </div>
+
+        {% if publication.bibtex %}
+        <div id="bib-{{ publication.bibtex_key }}" class="bibtex-drawer" hidden>
+          <div class="bibtex-toolbar">
+            <span class="bibtex-label">BibTeX</span>
+            <button
+              id="copy-bib-{{ publication.bibtex_key }}"
+              class="bibtex-copy-btn"
+              type="button"
+              data-copy-target="bib-code-{{ publication.bibtex_key }}"
+            >
+              Copy
+            </button>
+          </div>
+          <pre><code id="bib-code-{{ publication.bibtex_key }}">{{ publication.bibtex | strip }}</code></pre>
+        </div>
+        {% endif %}
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section id="projects" class="content-section" aria-labelledby="heading-projects">
+  <div class="section-header">
+    <h2 id="heading-projects" class="section-title">Fun Projects</h2>
+  </div>
+
+  <div class="projects-grid">
+    {% for project in site.data.projects %}
+    <article class="project-card">
+      <a class="project-media" href="{{ project.video_url }}" target="_blank" rel="noopener" aria-label="Watch {{ project.title }} video">
+        <img
+          src="{{ '/assets/img/' | prepend: site.baseurl | append: project.img }}"
+          alt="{{ project.title }} project preview"
+        >
+      </a>
+      <div class="project-body">
+        <p class="project-location">{{ project.location }}</p>
+        <h3 class="project-title">
+          <a href="{{ project.video_url }}" target="_blank" rel="noopener">{{ project.title }}</a>
+        </h3>
+        <p class="project-desc">{{ project.description }}</p>
+        <p class="project-teammates">{{ project.teammates }}</p>
+        <div class="action-pills">
+          {% if project.video_url %}
+          <a class="pill" href="{{ project.video_url }}" target="_blank" rel="noopener">Video</a>
+          {% endif %}
+          {% if project.url %}
+          <a class="pill" href="{{ project.url }}" target="_blank" rel="noopener">More info</a>
+          {% endif %}
+          {% for med in project.media %}
+            {% if med.url %}
+            <a class="pill" href="{{ med.url }}" target="_blank" rel="noopener">{{ med.label }}</a>
+            {% else %}
+            <a class="pill" href="{{ med }}" target="_blank" rel="noopener">Press</a>
+            {% endif %}
+          {% endfor %}
+        </div>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>

@@ -2,10 +2,9 @@
 <html lang="en">
 {% include head.html %}
 <body>
-
-  <div class="wrapper">
-    {{ content }}
-  </div>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  {{ content }}
+  {% include javascripts.html %}
   {% if jekyll.environment == 'production' %}
   {% include analytics.html %}
   {% endif %}

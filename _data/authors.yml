@@ -1,49 +1,86 @@
 sergi_joint:
-  name: <b>S. Caelles*</b>
+  name: "S. Caelles*"
+  self: true
 sergi:
-  name: <b>S. Caelles</b>
+  name: "S. Caelles"
+  self: true
+gemini_team:
+  name: "Gemini Team, Google (incl. S. Caelles)"
+  self: false
+anima:
+  name: "A. Singh"
+suhas:
+  name: "S. Yogin"
+weicheng:
+  name: "W. Kuo"
+ivor:
+  name: "I. Rendulic"
+ivan:
+  name: "I. Jurin"
+antoine_yang:
+  name: "A. Yang"
+  url: https://antoyang.github.io/
+et_al:
+  name: "et al."
+fabian:
+  name: "F. Mentzer"
+  url: https://fmentzer.github.io/
+george:
+  name: "G. Toderici"
+  url: https://scholar.google.com/citations?user=f-S8r_IAAAAJ&hl=en
+david_minnen:
+  name: "D. Minnen"
+  url: https://scholar.google.com/citations?user=S1_m-60AAAAJ&hl=en
+sung_jin:
+  name: "S.-J. Hwang"
+mario:
+  name: "M. Lučić"
+  url: https://scholar.google.com/citations?user=2-q0p_AAAAAJ&hl=en
+eirikur:
+  name: "E. Agustsson"
+  url: https://scholar.google.com/citations?user=b6zM6gEAAAAJ&hl=en
 albert_joint:
-  name: A. Pumarola*
+  name: "A. Pumarola*"
   url: https://www.albertpumarola.com/
 francesc:
-  name: F. Moreno-Noguer
+  name: "F. Moreno-Noguer"
   url: https://www.iri.upc.edu/people/fmoreno/
 alberto_sanfeliu:
-  name: A. Sanfeliu
+  name: "A. Sanfeliu"
   url: http://www.iri.upc.edu/people/sanfeliu/
 kevis_joint:
-  name: K.-K. Maninis*
+  name: "K.-K. Maninis*"
   url: http://www.vision.ee.ethz.ch/~kmaninis/
 kevis:
-  name: K.-K. Maninis
+  name: "K.-K. Maninis"
   url: http://www.vision.ee.ethz.ch/~kmaninis/
 jordi:
-  name: J. Pont-Tuset
+  name: "J. Pont-Tuset"
   url: http://jponttuset.cat/
 carles:
-  name: C. Ventura
+  name: "C. Ventura"
   url: http://sunai.uoc.edu/index.php/2016/10/13/dr-carles-ventura/
 yuhua:
-  name: Y. Chen
+  name: "Y. Chen"
   url: http://www.vision.ee.ethz.ch/~yuhchen/
 luc:
-  name: L. Van Gool
+  name: "L. Van Gool"
   url: https://scholar.google.com/citations?user=TwMib_QAAAAJ&hl=en&oi=ao
 federico:
-  name: F. Perazzi
+  name: "F. Perazzi"
   url: https://fperazzi.github.io/
 alberto:
-  name: A. Montes
+  name: "A. Montes"
   url: https://montesg.xyz/
 laura:
-  name: L. Leal-Taixé
+  name: "L. Leal-Taixé"
   url: https://dvl.in.tum.de/team/lealtaixe/
 daniel:
-  name: D. Cremers
+  name: "D. Cremers"
   url: https://www.google.com/search?q=daniel+cremers
 pablo:
-  name: P. Arbeláez
+  name: "P. Arbeláez"
   url: https://scholar.google.com/citations?user=k0nZO90AAAAJ&hl=en
 alexander:
-  name: A. Sorkine-Hornung
+  name: "A. Sorkine-Hornung"
   url: http://www.ahornung.net/

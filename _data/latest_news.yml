@@ -1,29 +1,50 @@
-- text: '<a href="https://arxiv.org/abs/2206.07307">VCT</a> was accepted at NeurIPS 2022.'
+- text: 'Released <a href="https://arxiv.org/abs/2611.25228" target="_blank" rel="noopener">MKA</a>, a benchmark for evaluating Multimodal Knowledge Agents on end-to-end professional tasks.'
+  date: "Nov 2026"
+
+- text: 'Launched <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-agentic-video-in-gemini/" target="_blank" rel="noopener">Agentic Video Understanding in Gemini</a>, cutting token usage by up to 88% while improving accuracy on long-form video.'
+  date: "Sep 2026"
+
+- text: 'Published the <a href="https://arxiv.org/abs/2507.06261" target="_blank" rel="noopener">Gemini 2.5</a> technical report covering advances in reasoning, multimodality, and long-context video understanding.'
+  date: "Jul 2025"
+
+- text: 'Shared our latest progress on <a href="https://developers.googleblog.com/en/gemini-2-5-video-understanding/" target="_blank" rel="noopener">video understanding with Gemini 2.5</a> on the Google Developers Blog.'
+  date: "May 2025"
+
+- text: 'Published the <a href="https://arxiv.org/abs/2403.05530" target="_blank" rel="noopener">Gemini 1.5</a> technical report, unlocking multimodal understanding across millions of tokens of context.'
+  date: "Mar 2024"
+
+- text: 'Released <a href="https://arxiv.org/abs/2312.11805" target="_blank" rel="noopener">Gemini</a>, a family of natively multimodal models from Google DeepMind.'
+  date: "Dec 2023"
+
+- text: 'Joined the Gemini team at <a href="https://deepmind.google/" target="_blank" rel="noopener">Google DeepMind</a> focusing on video understanding capabilities.'
+  date: "Sep 2023"
+
+- text: '<a href="https://arxiv.org/abs/2206.07307" target="_blank" rel="noopener">VCT: A Video Compression Transformer</a> was accepted at NeurIPS 2022.'
   date: "Nov 2022"
 
-- text: 'I gave  <a href="https://www.youtube.com/watch?v=6OTB5Og8oe4&list=PLPtQK8rJZ9HxUE1O95sF5ZKFM6Bt_QLSR&index=5">a talk</a> in the <a href="https://fvc-workshop.github.io/">1st Future Video Conferencing Workshop</a> at CVPR 2021.'
+- text: 'Gave <a href="https://www.youtube.com/watch?v=6OTB5Og8oe4&list=PLPtQK8rJZ9HxUE1O95sF5ZKFM6Bt_QLSR&index=5" target="_blank" rel="noopener">a talk</a> at the <a href="https://fvc-workshop.github.io/" target="_blank" rel="noopener">1st Future Video Conferencing Workshop</a> at CVPR 2021.'
   date: "Jun 2021"
-  
-- text: 'I joined the Perception team at <a href="https://research.google/">Google Research</a> as a Research Scientist.'
+
+- text: 'Joined the Perception team at <a href="https://research.google/" target="_blank" rel="noopener">Google Research</a> as a Research Scientist.'
   date: "Jul 2020"
-  
-- text: 'I am interning in the Perception team at <a href="https://research.google/">Google Research</a> until November 2019.'
+
+- text: 'Research intern in the Perception team at <a href="https://research.google/" target="_blank" rel="noopener">Google Research</a>.'
   date: "Jul 2019"
 
-- text: 'We have published all the details for <a href="https://davischallenge.org/challenge2019/index.html target="_blank"">DAVIS 2019 Challenges</a>.'
+- text: 'Published details for the <a href="https://davischallenge.org/challenge2019/index.html" target="_blank" rel="noopener">DAVIS 2019 Challenges</a>.'
   date: "Mar 2019"
 
-- text: 'We have release all the object categories for <a href="https://davischallenge.org/davis2017/code.html#semantics">DAVIS 2017</a>.'
+- text: 'Released all object categories for <a href="https://davischallenge.org/davis2017/code.html#semantics" target="_blank" rel="noopener">DAVIS 2017</a>.'
   date: "Aug 2018"
 
-- text: 'I am interning in the AR/VR team at <a href="https://research.fb.com/">Facebook</a> until November 2018.'
+- text: 'Research intern in the AR/VR team at <a href="https://research.fb.com/" target="_blank" rel="noopener">Facebook</a>.'
   date: "Jul 2018"
 
-- text: 'The DAVIS Challenge 2018 has finished check the final <a href="https://davischallenge.org/challenge2018/leaderboard.html">results</a> and <a href="https://davischallenge.org/challenge2018/publications.html">publications</a>.'
+- text: 'The DAVIS Challenge 2018 concluded — check the final <a href="https://davischallenge.org/challenge2018/leaderboard.html" target="_blank" rel="noopener">results</a> and <a href="https://davischallenge.org/challenge2018/publications.html" target="_blank" rel="noopener">publications</a>.'
   date: "Jun 2018"
 
-- text: 'Our extension of OSVOS, <a href="http://people.ee.ethz.ch/~cvlsegmentation/osvos-s/">OSVOS-S</a>, has been accepted by TPAMI!'
-  date: "May  2018"
+- text: 'Our extension of OSVOS, <a href="http://people.ee.ethz.ch/~cvlsegmentation/osvos-s/" target="_blank" rel="noopener">OSVOS-S</a>, was accepted by TPAMI.'
+  date: "May 2018"
 
-- text: '<a href="http://www.vision.ee.ethz.ch/~cvlsegmentation/dextr/">Deep Extreme Cut (DEXTR)</a> was accepted at CVPR 2018!'
+- text: '<a href="http://www.vision.ee.ethz.ch/~cvlsegmentation/dextr/" target="_blank" rel="noopener">Deep Extreme Cut (DEXTR)</a> was accepted at CVPR 2018.'
   date: "Mar 2018"

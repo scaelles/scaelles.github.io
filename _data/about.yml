@@ -1,5 +1,40 @@
-text: |
-  I am a Staff Research Engineer in the Gemini team at <a href="https://deepmind.google/">Google DeepMind</a>. Before, I was a PhD student at the <a href="http://www.vision.ee.ethz.ch/en/" target="_blank">Computer Vision Lab</a> in <a href="https://www.ethz.ch/en.html" target="_blank">Eidgenössische Technische Hochschule Zürich (ETH Zürich)</a> under the supervision of <a href="https://scholar.google.com/citations?user=TwMib_QAAAAJ&hl=en&oi=ao" target="_blank">Prof. Luc Van Gool</a> and the guidance of <a href="http://jponttuset.cat/" target="_blank">Dr. Jordi Pont-Tuset</a>. I received a Degree and M.Sc. in Telecommunications Engineering from the <a href="https://telecos.upc.edu/ca" target="_blank">Universitat Politecnica de Catalunya (UPC)</a>. 
-  <br><br>I have interned at Bell Labs with <a href="https://scholar.google.com/citations?user=H0bWok4AAAAJ&hl=en&oi=ao" target="_blank">Prof. Sebastian Randel</a>, Facebook with <a href="https://scholar.google.com/citations?user=YB8_6gkAAAAJ&hl=en" target="_blank">Prof. Fernando de la Torre</a>, and Google Research with <a href="https://scholar.google.com/citations?user=4QvYJ00AAAAJ&hl=en" target="_blank">Prof. Vittorio Ferrari</a>.
-  Throughout my career, I have worked in segmentation with special focus on video object segmentation by using deep learning. Currently, my focus is on advancing the video understanding capabilities of Gemini, see our <a href="https://developers.googleblog.com/en/gemini-2-5-video-understanding/" target="_blank"> latest progress update</a>.
-  <br><br>More info in my <a href="/assets/curriculum-vitae.pdf" | prepend: site.baseurl target="_blank">CV</a>.
+paragraphs:
+  - >-
+    I am a Staff Research Engineer in the Gemini team at
+    <a href="https://deepmind.google/" target="_blank" rel="noopener">Google DeepMind</a>,
+    where I focus on advancing the video understanding and multimodal capabilities of Gemini.
+  - >-
+    Previously, I worked in the Perception team at
+    <a href="https://research.google/" target="_blank" rel="noopener">Google Research</a>
+    and completed my PhD at the
+    <a href="http://www.vision.ee.ethz.ch/en/" target="_blank" rel="noopener">Computer Vision Lab</a>
+    at
+    <a href="https://www.ethz.ch/en.html" target="_blank" rel="noopener">ETH Zürich</a>
+    under the supervision of
+    <a href="https://scholar.google.com/citations?user=TwMib_QAAAAJ&hl=en" target="_blank" rel="noopener">Prof. Luc Van Gool</a>
+    and the guidance of
+    <a href="http://jponttuset.cat/" target="_blank" rel="noopener">Dr. Jordi Pont-Tuset</a>.
+    Before that, I received my B.Sc. and M.Sc. in Telecommunications Engineering from the
+    <a href="https://telecos.upc.edu/ca" target="_blank" rel="noopener">Universitat Politècnica de Catalunya (UPC)</a>.
+  - >-
+    Along the way, I interned at Bell Labs with
+    <a href="https://scholar.google.com/citations?user=H0bWok4AAAAJ&hl=en" target="_blank" rel="noopener">Prof. Sebastian Randel</a>,
+    Facebook with
+    <a href="https://scholar.google.com/citations?user=YB8_6gkAAAAJ&hl=en" target="_blank" rel="noopener">Prof. Fernando de la Torre</a>,
+    and Google Research with
+    <a href="https://scholar.google.com/citations?user=4QvYJ00AAAAJ&hl=en" target="_blank" rel="noopener">Prof. Vittorio Ferrari</a>.
+    Throughout my research career, I have focused on video understanding, deep learning, and video object segmentation (co-organizing the DAVIS Challenges at CVPR 2017–2020).
+
+highlights:
+  - period: "2023 – Present"
+    role: "Staff Research Engineer"
+    org: "Gemini team, Google DeepMind"
+  - period: "2020 – 2023"
+    role: "Research Scientist → Senior Research Engineer"
+    org: "Perception team, Google Research"
+  - period: "2016 – 2020"
+    role: "PhD in Computer Vision"
+    org: "Computer Vision Lab, ETH Zürich"
+  - period: "2010 – 2016"
+    role: "B.Sc. & M.Sc. in Telecommunications Engineering"
+    org: "ETSETB, UPC Barcelona"
